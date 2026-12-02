@@ -29,6 +29,17 @@
   </a>
 </p>
 
+<!-- ACCESO DIRECTO AL PORTAFOLIO -->
+
+<p align="center">
+  <a href="https://matiasserrato156-dotcom.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/🌐_VISITAR_MI_PORTAFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Visitar mi portafolio"/>
+  </a>
+  <a href="https://github.com/matiasserrato156-dotcom/portfolio">
+    <img src="https://img.shields.io/badge/VER_CÓDIGO_FUENTE-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositorio del portafolio"/>
+  </a>
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-00D9FF?style=flat-square"/>
   <img src="https://img.shields.io/badge/FOCUS-TECHNOLOGY-8A2BE2?style=flat-square"/>
@@ -187,6 +198,23 @@ Me identifico con la disciplina, la responsabilidad, la creatividad y, sobre tod
 
 </tr>
 </table>
+
+<!-- PORTAFOLIO -->
+
+<h3 align="center">🌐 MI PORTAFOLIO PERSONAL</h3>
+
+<p align="center">
+  Un espacio donde presento mi perfil, mi aprendizaje, mis tecnologías y los proyectos que estoy construyendo.
+</p>
+
+<p align="center">
+  <a href="https://matiasserrato156-dotcom.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/ABRIR_PORTAFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+  </a>
+  <a href="https://github.com/matiasserrato156-dotcom/portfolio">
+    <img src="https://img.shields.io/badge/VER_REPOSITORIO-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/matiasserrato156-dotcom?tab=repositories">
