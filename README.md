@@ -1,197 +1,199 @@
 
-<!-- =================================================== -->
-<!--             MATÍAS SERRATO - GITHUB                 -->
-<!--              CYBER DEVELOPER PROFILE                -->
-<!-- =================================================== -->
+<!-- ========================================= -->
+<!--              BANNER PRINCIPAL              -->
+<!-- ========================================= -->
 
-<div align="center">
+<p align="center">
+  <img src="./banner-fullstack.png" width="100%" alt="Matías Serrato - Full Stack Developer"/>
+</p>
 
-<img src="./banner-fullstack.png" width="100%" alt="Matías Serrato - Full Stack Developer"/>
+<!-- ========================================= -->
+<!--               PRESENTACIÓN                -->
+<!-- ========================================= -->
 
-<br/>
+<h1 align="center">⚡ MATÍAS SERRATO ⚡</h1>
 
-# MATÍAS SERRATO
+<h3 align="center">
+  FULL STACK DEVELOPER EN FORMACIÓN
+</h3>
 
-### `FULL STACK DEVELOPER`
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Desarrollador+Full+Stack;Construyendo+soluciones+digitales;Explorando+Inteligencia+Artificial;Aprendiendo+%7C+Creando+%7C+Mejorando" alt="Typing SVG"/>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Desarrollando+soluciones+digitales;Frontend+%7C+Backend+%7C+Bases+de+datos;Explorando+Inteligencia+Artificial;Aprendiendo+%7C+Construyendo+%7C+Mejorando" alt="Texto animado"/>
-
-<br/>
-
-Construyendo aplicaciones web, explorando nuevas tecnologías y desarrollando soluciones mediante proyectos prácticos.
-
-<br/>
-
-<a href="https://github.com/matiasserrato156-dotcom">
-<img src="https://img.shields.io/badge/GITHUB-MIS_REPOSITORIOS-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
-</a>
-<a href="https://github.com/matiasserrato156-dotcom?tab=repositories">
-<img src="https://img.shields.io/badge/PROYECTOS-EXPLORAR-241B4B?style=for-the-badge&logo=github&logoColor=BF7BFF"/>
-</a>
-
-</div>
+<p align="center">
+  <a href="https://github.com/matiasserrato156-dotcom">
+    <img src="https://img.shields.io/badge/GITHUB-MATÍAS%20SERRATO-00D9FF?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://github.com/matiasserrato156-dotcom?tab=repositories">
+    <img src="https://img.shields.io/badge/PROJECTS-PORTFOLIO-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
+
+<!-- ========================================= -->
+<!--                  SOBRE MÍ                  -->
+<!-- ========================================= -->
 
 <h2 align="center">▰ ABOUT ME / SOBRE MÍ ▰</h2>
 
-<div align="center">
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="60%" valign="center">
 
-### 👨‍💻 Perfil
+### 👨‍💻 ¿Quién soy?
 
-- 💻 Desarrollador Full Stack en formación.
-- 🌱 Fortaleciendo mis habilidades de desarrollo.
-- 🧩 Construyendo aplicaciones funcionales.
-- 🤖 Explorando inteligencia artificial.
-- 🎯 Enfocado en crear software útil y mantenible.
-- 🤝 Interesado en colaborar y aprender.
+Soy un desarrollador Full Stack en formación, interesado en construir aplicaciones y soluciones tecnológicas que resuelvan problemas reales.
+
+Me encuentro fortaleciendo mis conocimientos en desarrollo frontend, backend, bases de datos y herramientas de inteligencia artificial.
+
+Me gusta aprender mediante proyectos prácticos, explorar nuevas tecnologías y mejorar continuamente la calidad de mi código.
+
+**Mi objetivo:** desarrollar soluciones completas, útiles, organizadas y fáciles de mantener.
 
 </td>
-<td width="50%" valign="top">
+<td width="40%" align="center" valign="center">
 
-### 🎯 Objetivos
-
-- Desarrollar soluciones digitales.
-- Mejorar mis habilidades de frontend.
-- Fortalecer conocimientos de backend.
-- Aprender arquitectura y bases de datos.
-- Explorar nuevas herramientas tecnológicas.
-- Crear proyectos cada vez más completos.
+<img src="https://github-readme-stats.vercel.app/api?username=matiasserrato156-dotcom&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="100%" alt="GitHub Overview"/>
 
 </td>
 </tr>
 </table>
 
-</div>
-
 ---
+
+<!-- ========================================= -->
+<!--               TECNOLOGÍAS                 -->
+<!-- ========================================= -->
 
 <h2 align="center">▰ TECH STACK / TECNOLOGÍAS ▰</h2>
 
-<div align="center">
+<h3 align="center">🎨 FRONTEND DEVELOPMENT</h3>
 
-### 🎨 FRONTEND DEVELOPMENT
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,angular,vite&theme=dark" alt="Frontend technologies"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,angular,vite&theme=dark" alt="Frontend"/>
+<h3 align="center">⚙️ BACKEND DEVELOPMENT</h3>
 
-### ⚙️ BACKEND DEVELOPMENT
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,java,php,laravel&theme=dark" alt="Backend technologies"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,php,laravel&theme=dark" alt="Backend"/>
+<h3 align="center">🗄️ DATABASES</h3>
 
-### 🗄️ DATABASES
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Database technologies"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Bases de datos"/>
+<h3 align="center">🤖 ARTIFICIAL INTELLIGENCE</h3>
 
-### 🤖 ARTIFICIAL INTELLIGENCE
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-EXPLORATION-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LLM-TECHNOLOGY-00D9FF?style=for-the-badge"/>
+</p>
 
-<img src="https://img.shields.io/badge/AI-Exploration-7C3AED?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/LLM-Technology-0D1117?style=for-the-badge&logo=ollama&logoColor=00D9FF"/>
+<h3 align="center">🔧 DEVELOPMENT TOOLS</h3>
 
-### 🔧 DEVELOPMENT TOOLS
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea&theme=dark" alt="Herramientas"/>
-
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea&theme=dark" alt="Development tools"/>
+</p>
 
 ---
 
-<h2 align="center">▰ FEATURED PROJECTS / PROYECTOS ▰</h2>
+<!-- ========================================= -->
+<!--                 PROYECTOS                 -->
+<!-- ========================================= -->
 
-<div align="center">
+<h2 align="center">▰ FEATURED PROJECTS / PROYECTOS ▰</h2>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-<h3 align="center">🌱 RAÍCES</h3>
+### 🌱 RAÍCES
 
-<p align="center">
 Plataforma web colaborativa orientada a productos artesanales.
+
+<p>
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/JavaScript-Language-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 </p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/JavaScript-Language-F7DF1E?style=flat-square&logo=javascript"/>
-<img src="https://img.shields.io/badge/PHP-Backend-777BB4?style=flat-square&logo=php"/>
-<img src="https://img.shields.io/badge/Laravel-Framework-FF2D20?style=flat-square&logo=laravel"/>
+<p>
+  <img src="https://img.shields.io/badge/PHP-Backend-777BB4?style=flat-square&logo=php&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Laravel-Framework-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
 </p>
 
-<p align="center">
 <a href="https://github.com/matiasserrato156-dotcom/raices">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
-</p>
 
 </td>
-<td width="50%" valign="top">
 
-<h3 align="center">📚 BiblioSENA</h3>
+<td width="50%" align="center" valign="top">
 
-<p align="center">
+### 📚 BiblioSENA
+
 Proyecto de biblioteca en desarrollo.
+
+<p>
+  <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-8A2BE2?style=for-the-badge"/>
 </p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-7C3AED?style=flat-square"/>
-</p>
-
-<p align="center">
 Tecnologías y descripción técnica pendientes de completar según su implementación real.
-</p>
 
-<p align="center">
 <a href="https://github.com/matiasserrato156-dotcom?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORIES-BF7BFF?style=for-the-badge&logo=github&logoColor=black"/>
+  <img src="https://img.shields.io/badge/VIEW_REPOSITORIES-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-</p>
 
 </td>
 </tr>
 </table>
 
-</div>
-
 ---
+
+<!-- ========================================= -->
+<!--              ESTADÍSTICAS                 -->
+<!-- ========================================= -->
 
 <h2 align="center">▰ GITHUB ANALYTICS / ESTADÍSTICAS ▰</h2>
 
-<div align="center">
+<h3 align="center">📊 DEVELOPMENT OVERVIEW</h3>
 
-### 📊 DEVELOPMENT OVERVIEW
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=matiasserrato156-dotcom&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matiasserrato156-dotcom&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=matiasserrato156-dotcom&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=BF7BFF&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics"/>
+<h3 align="center">🔥 CONTRIBUTION STREAK</h3>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matiasserrato156-dotcom&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Top Languages"/>
-
-<br/>
-
-### ⚡ CONTRIBUTION STREAK
-
-<img width="70%" src="https://streak-stats.demolab.com?user=matiasserrato156-dotcom&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=BF7BFF&currStreakLabel=00D9FF" alt="Contribution Streak"/>
-
-</div>
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=matiasserrato156-dotcom&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
 
 ---
+
+<!-- ========================================= -->
+<!--             SERPIENTE GITHUB              -->
+<!-- ========================================= -->
 
 <h2 align="center">▰ CONTRIBUTION ACTIVITY / ACTIVIDAD ▰</h2>
 
-<div align="center">
+<h3 align="center">🐍 CONTRIBUTION SNAKE</h3>
 
-### 🐍 CONTRIBUTION SNAKE
-
-<img src="https://raw.githubusercontent.com/matiasserrato156-dotcom/matiasserrato156-dotcom/output/snake.svg" width="100%" alt="Animación de contribuciones"/>
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/matiasserrato156-dotcom/matiasserrato156-dotcom/output/snake.svg" alt="Contribution Snake"/>
+</p>
 
 ---
 
-<h2 align="center">▰ DEVELOPMENT PHILOSOPHY ▰</h2>
+<!-- ========================================= -->
+<!--            FILOSOFÍA DESARROLLO           -->
+<!-- ========================================= -->
 
-<div align="center">
+<h2 align="center">▰ DEVELOPMENT PHILOSOPHY ▰</h2>
 
 <table>
 <tr>
@@ -204,6 +206,7 @@ Tecnologías y descripción técnica pendientes de completar según su implement
 Código limpio y estructurado.
 
 </td>
+
 <td align="center" width="25%">
 
 ### 🧪
@@ -213,6 +216,7 @@ Código limpio y estructurado.
 Probar y mejorar funcionalidades.
 
 </td>
+
 <td align="center" width="25%">
 
 ### 📘
@@ -222,6 +226,7 @@ Probar y mejorar funcionalidades.
 Documentar procesos y proyectos.
 
 </td>
+
 <td align="center" width="25%">
 
 ### 🚀
@@ -234,22 +239,26 @@ Aprender y evolucionar continuamente.
 </tr>
 </table>
 
-</div>
-
 ---
+
+<!-- ========================================= -->
+<!--                  CONTACTO                 -->
+<!-- ========================================= -->
 
 <h2 align="center">▰ CONNECT WITH ME / CONTACTO ▰</h2>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/matiasserrato156-dotcom">
+    <img src="https://img.shields.io/badge/GITHUB-MATÍAS%20SERRATO-00D9FF?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
-<a href="https://github.com/matiasserrato156-dotcom">
-<img src="https://img.shields.io/badge/GITHUB-MATÍAS_SERRATO-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
-</a>
+<br/>
 
-<br/><br/>
+<h3 align="center">
+  <code>CODE • BUILD • IMPROVE • REPEAT</code>
+</h3>
 
-### `CODE • BUILD • IMPROVE • REPEAT`
-
-<sub>✨ Aprendiendo, construyendo y mejorando un proyecto a la vez. 🚀</sub>
-
-</div>
+<p align="center">
+  ✨ Aprendiendo, construyendo y mejorando un proyecto a la vez. 🚀
+</p>
